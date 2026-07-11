@@ -1,0 +1,22 @@
+services:
+  - type: web
+    name: bot-anepsa
+    env: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: OPENAI_API_KEY
+        sync: false
+      - key: OPENAI_MODEL
+        value: gpt-5.6-luna
+      - key: OPENAI_REASONING_EFFORT
+        value: low
+      - key: OPENAI_VECTOR_STORE_ID
+        sync: false
+      - key: LEADS_EMAIL
+        sync: false
+      - key: RESEND_API_KEY
+        sync: false
+      - key: FROM_EMAIL
+        value: Bot ANEPSA <onboarding@resend.dev>

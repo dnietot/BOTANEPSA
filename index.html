@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Asistente ANEPSA</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="brand-panel" aria-label="ANEPSA Mexico">
+        <div class="brand-mark">A</div>
+        <p class="eyebrow">ANEPSA Mexico</p>
+        <h1>Peritos valuadores certificados</h1>
+        <p class="intro">Avaluos inmobiliarios, industriales y financieros con cobertura nacional.</p>
+        <div class="status-list" aria-label="Lineas principales">
+          <span>Inmobiliario</span>
+          <span>Industrial</span>
+          <span>Financiero</span>
+          <span>Activo fijo</span>
+        </div>
+        <div class="trust-strip" aria-label="Respaldo">
+          <span>SAT</span>
+          <span>SHCP</span>
+          <span>IMSS</span>
+          <span>INDAABIN</span>
+        </div>
+      </section>
+
+      <section class="chat-panel" aria-label="Chat del asistente">
+        <header class="chat-header">
+          <div>
+            <p class="eyebrow">Cotizacion</p>
+            <h2>Asistente ANEPSA</h2>
+          </div>
+          <button id="resetButton" class="ghost-button" type="button">Reiniciar</button>
+        </header>
+
+        <div id="messages" class="messages" aria-live="polite"></div>
+
+        <form id="chatForm" class="composer">
+          <input id="chatInput" type="text" autocomplete="off" placeholder="Escribe tu solicitud..." aria-label="Mensaje">
+          <button id="sendButton" type="submit">Enviar</button>
+        </form>
+      </section>
+
+      <aside class="lead-panel" aria-label="Datos capturados">
+        <div class="lead-header">
+          <p class="eyebrow">Lead</p>
+          <h2>Solicitud</h2>
+        </div>
+        <dl id="leadSummary" class="lead-summary"></dl>
+        <div class="lead-actions">
+          <button id="submitLeadButton" type="button">Enviar lead</button>
+          <button id="downloadButton" class="ghost-button" type="button">Descargar JSON</button>
+        </div>
+        <p id="leadStatus" class="small-note">Pendiente de completar datos.</p>
+      </aside>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
